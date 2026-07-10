@@ -12,6 +12,7 @@
 
 - Gradle Wrapper собирает проект без глобально установленного Gradle.
 - Сборка проходит на чистой JDK 21 для линии 1.21.1.
+- GitHub Actions автоматически выполняет Gradle build для каждого Pull Request в `main` и каждого push в `main`.
 - `runClient` запускается до главного меню.
 - `runServer` запускается и принимает подключение клиента.
 - Dedicated server не загружает client-only классы.
