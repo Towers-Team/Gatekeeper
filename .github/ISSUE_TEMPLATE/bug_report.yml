@@ -1,0 +1,66 @@
+name: Bug report
+description: Report a reproducible Gatekeeper problem
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include access tokens, private server addresses or personal data.
+  - type: input
+    id: gatekeeper-version
+    attributes:
+      label: Gatekeeper version or commit
+      placeholder: 0.1.0-alpha / commit hash
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft and NeoForge version
+    validations:
+      required: true
+  - type: input
+    id: java
+    attributes:
+      label: Java version
+      placeholder: Temurin 21.0.x
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Singleplayer
+        - Integrated server with other clients
+        - Dedicated server
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Provide a minimal numbered sequence.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Attach the full file when possible; do not paste only the final line.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods and datapacks
+      description: Reproduce with the smallest possible set.

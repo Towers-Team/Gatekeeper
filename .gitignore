@@ -1,0 +1,56 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# Local Minecraft runs
+run/
+runs/
+logs/
+crash-reports/
+*.log
+
+# Java
+*.class
+hs_err_pid*
+replay_pid*
+
+# Local environment
+.env
+.env.*
+!.env.example
+local.properties
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Archives and built artifacts
+*.jar
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Keep Gradle Wrapper JAR tracked
+!gradle/wrapper/gradle-wrapper.jar
